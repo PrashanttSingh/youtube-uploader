@@ -1,0 +1,17 @@
+﻿.venv/
+__pycache__/
+.env
+client_secret*.json
+yt_token.json
+*.mp4
+uploaded/
+GEMINI.md
+conversation_log.md
+long_term_memory.md
+.memory_sync_state.json
+channel_analytics.json
+competitor_trends.json
+learned_patterns.json
+video_memory.jsonl
+pending_batch.json
+thumbnails/

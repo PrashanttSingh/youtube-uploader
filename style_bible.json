@@ -1,0 +1,8 @@
+{
+  "channel": "@twisthub123",
+  "format": "YouTube Shorts comedy (hook -> twist -> unexpected punchline)",
+  "tone": "Natural Hindi/Hinglish with quirky, relatable characters",
+  "naming_rule": "1 or 2 lowercase English words joined by underscore (e.g. time_charger, wrong_portal)",
+  "title_rule": "Punchy, under 90 characters, include #shorts, match the real twist without fake clickbait",
+  "description_rule": "Short, accurate summary of the clip with #shorts and #comedy"
+}
